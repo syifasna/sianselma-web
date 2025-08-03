@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> SIANSELMA </title>
+
+  <!-- ======= Google Font =======-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+  <!-- End Google Font-->
+
+  <!-- ======= Styles =======-->
+  <link href="assets/vendors/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendors/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/vendors/glightbox/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendors/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendors/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <!-- End Styles-->
+
+  <script>
+    // Apply the theme as early as possible to avoid flicker
+    (function () {
+      const storedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', storedTheme);
+    })();
+  </script>
+</head>
+
+<body>
+
+
+  <!-- ======= Site Wrap =======-->
+  <div class="site-wrap">
+
+    <!-- ======= Header =======-->
+    <header class="sianselma-navbar navbar navbar-expand-lg dark p-3" aria-label="navbar">
+      <div class="container-fluid d-flex align-items-center justify-content-between">
+
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <!-- Logo di kiri -->
+          <img src="assets/images/dishub.png" alt="Logo" style="width: 40px; height: auto;">
+
+          <!-- Teks di kanan -->
+          <div class="d-flex flex-column justify-content-center">
+            <div class="fw-bold" style="line-height: 1;">SIANSELMA</div>
+            <span style="font-size: 0.85rem;">Sistem Informasi Andalalin Kota Tangerang Selatan Mandiri</span>
+          </div>
+        </a>
+
+        <!-- Start offcanvas-->
+        <div class="offcanvas offcanvas-start w-75" id="sianselma-navbars" tabindex="-1"
+          aria-labelledby="sianselma-navbarsLabel">
+          <div class="offcanvas-header">
+            <div class="offcanvas-header-logo">
+              <a class="logo-link" id="sianselma-navbarsLabel" href="index.html">
+                <img class="logo dark img-fluid" src="assets/images/dishub.png" alt="image placeholder">
+              </a>
+
+            </div>
+            <button class="btn-close btn-close-black" type="button" data-bs-dismiss="offcanvas"
+              aria-label="Close"></button>
+          </div>
+
+          <div class="offcanvas-body align-items-lg-center">
+            <ul class="navbar-nav nav me-auto ps-lg-5 mb-2 mb-lg-0">
+              <li class="nav-item"><a class="nav-link scroll-link active" aria-current="page"
+                  href="#beranda">Beranda</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#tentang-kami">Tentang Kami</a></li>
+               <li class="nav-item"><a class="nav-link scroll-link" href="#services">Layanan</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#cara-upload">Tata Cara Unggah</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#peraturan">Peraturan</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#persyaratan">Persyaratan</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#kontak">Kontak</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- End offcanvas-->
+
+        <div class="ms-auto w-auto">
+          <div class="header-social d-flex align-items-center gap-1"><a class="btn btn-primary py-2" href="http://l.ead.me/bgBDQT" target="_blank">Daftar</a>
+            <button class="sianselma-navbar-toggler justify-content-center align-items-center ms-auto"
+              data-bs-toggle="offcanvas" data-bs-target="#sianselma-navbars" aria-controls="sianselma-navbars"
+              aria-label="Toggle navigation" aria-expanded="false">
+              <svg class="sianselma-icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="21" x2="3" y1="6" y2="6"></line>
+                <line x1="15" x2="3" y1="12" y2="12"></line>
+                <line x1="17" x2="3" y1="18" y2="18"></line>
+              </svg>
+              <svg class="sianselma-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+    <!-- End Header-->
+
+    <!-- ======= Main =======-->
+    <main>
+      <!-- ======= Hero =======-->
+      <section class="hero__v6 section" id="beranda">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <div class="row">
+                <div class="col-lg-11"><span class="hero-subtitle text-uppercase" data-aos="fade-up"
+                    data-aos-delay="0">SI-ANSELMA</span>
+                  <h1 class="hero-title mb-3 text-white" data-aos="fade-up" data-aos-delay="100">Sistem Informasi
+                    Andalalin Kota Tangerang Selatan Mandiri</h1>
+                  <div class="cta d-flex gap-2 mb-4 mb-lg-5" data-aos="fade-up" data-aos-delay="300"><a class="btn"
+                      href="http://l.ead.me/bgBDQT" target="_blank">Daftar Sekarang</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-img">
+                <img class="img-card img-fluid" src="assets/images/cs-selma.png" alt="Image card" data-aos="fade-down"
+                  data-aos-delay="600">
+                <img class="img-main img-fluid rounded-4" src="assets/images/dishub.png"
+                  style="width: 400px; height: auto;" alt="Hero Image" data-aos="fade-in" data-aos-delay="500">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- End Hero-->
+      </section>
+      <!-- End Hero-->
+
+      <!-- ======= Tentang Kami =======-->
+      <section class="tentang-kami__v4 section" id="tentang-kami">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6 order-md-2">
+              <div class="row justify-content-end">
+                <div class="col-md-11 mb-4 mb-md-0"><span class="subtitle text-uppercase mb-3" data-aos="fade-up"
+                    data-aos-delay="0">Tentang Kami</span>
+                  <h2 class="mb-4" data-aos="fade-up" data-aos-delay="100">Dinas Perhubungan Kota Tangerang Selatan</h2>
+                  <div data-aos="fade-up" data-aos-delay="200">
+                    <p>SI-ANSELMA merupakan sebuah platform digital berbasis sistem informasi yang direncanakan oleh
+                      Dinas Perhubungan Kota Tangerang Selatan dengan tujuan untuk memfasilitasi proses permohonan,
+                      pengelolaan, dan verifikasi Analisis Dampak Lalu Lintas (Andalalin) secara mandiri, transparan,
+                      dan efisien.</p>
+                    <h4 class="small fw-bold mt-4 mb-3" data-aos="fade-up" data-aos-delay="300">Misi Dinas Perhubungan
+                      Kota Tangerang Selatan</h4>
+                    <p>Misi Kepala Daerah dan Wakil Kepala Daerah terpilih Kota Tangerang Selatan periode 2021-2026
+                      ditetapkan sebagai berikut</p>
+                  </div>
+                  <ul class="d-flex flex-row flex-wrap list-unstyled gap-3 kontak" data-aos="fade-up"
+                    data-aos-delay="400">
+                    <li class="d-flex align-items-center gap-2"><span class="icon rounded-circle text-center"><i
+                          class="bi bi-check"></i></span><span class="text">Pembangunan Sumber Daya Manusia (SDM) yang
+                        Unggul</span></li>
+                    <li class="d-flex align-items-center gap-2"><span class="icon rounded-circle text-center"><i
+                          class="bi bi-check"></i></span><span class="text">Pembangunan Infrastruktur yang Saling
+                        Terkoneksi</span></li>
+                    <li class="d-flex align-items-center gap-2"><span class="icon rounded-circle text-center"><i
+                          class="bi bi-check"></i></span><span class="text">Membangun Kota Lestari</span></li>
+                    <li class="d-flex align-items-center gap-2"><span class="icon rounded-circle text-center"><i
+                          class="bi bi-check"></i></span><span class="text">Meningkatkan Ekonomi Berbasi Nilai Tambah
+                        Tinggi di Sektor Ekonomi Kreatif</span></li>
+                    <li class="d-flex align-items-center gap-2"><span class="icon rounded-circle text-center"><i
+                          class="bi bi-check"></i></span><span class="text">Membangun Birokrasi yang Efektif dan
+                        Efisien</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="img-wrap position-relative"><img class="img-fluid rounded-4" src="assets/images/img-3.jpeg"
+                  alt="image placeholder" data-aos="fade-up" data-aos-delay="0">
+                <div class="mission-statement p-4 rounded-4 d-flex gap-4" data-aos="fade-up" data-aos-delay="100">
+                  <div class="mission-icon text-center rounded-circle"><i class="bi bi-lightbulb fs-4"></i></div>
+                  <div>
+                    <h3 class="text-uppercase fw-bold">Visi</h3>
+                    <p class="fs-5 mb-0">Visi Dinas Perhubungan Kota Tangerang Selatan mengikuti visi dari kepala daerah
+                      dan wakil kepala daerah terpilih yang tercantum dalam Rencana Strategis tahun 2021 – 2026 yaitu
+                      "Terwujudnya Tangsel Unggul, Menuju Kota Lestari, Saling Terkoneksi, Efektif dan Efisien</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End tentang-kami-->
+
+      <!-- ======= Services =======-->
+      <section class="section services__v3" id="services">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-md-8 mx-auto text-center"><span class="subtitle text-uppercase mb-3" data-aos="fade-up"
+                data-aos-delay="0">Layanan</span>
+              <h2 class="mb-3" data-aos="fade-up" data-aos-delay="100">Dishub Tanggerang Selatan Melayani Berbagai
+                Kebutuhan Masyarakat</h2>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="0">
+              <div class="service-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between gap-5">
+                <div><span class="icon mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                      x="0" y="0" viewbox="0 0 64 64" style="enable-background:new 0 0 512 512" xml:space="preserve">
+                      <g>
+                        <path
+                          d="m57.936 58.647-4.47-11.871a9.542 9.542 0 0 0-5.914-5.693l-7.659-2.609-1.944-2.116v-2.62a13.043 13.043 0 0 0 4.739-5.175 14.256 14.256 0 0 0 3.237.14 2.909 2.909 0 0 0 2.905-2.906v-5.382a2.895 2.895 0 0 0-1.495-2.523 13.84 13.84 0 0 0-2.807-7.777 1 1 0 0 0-1.597 1.205 11.879 11.879 0 0 1 2.386 6.19c-.012-.01-2.017.036-1.987-.023-4.064-11.113-18.668-11.126-22.702.024h-1.875c.73-9.938 13.556-14.987 21.539-8.81a1 1 0 0 0 1.196-1.605c-9.394-7.24-24.311-1.02-24.754 10.758a2.895 2.895 0 0 0-1.566 2.561v5.382a2.909 2.909 0 0 0 2.905 2.906c.4-.042 2.932.115 3.213-.122a12.843 12.843 0 0 0 4.542 5.038v2.757l-1.825 2.184-7.553 2.521a9.547 9.547 0 0 0-5.917 5.695l-4.47 11.871a1.008 1.008 0 0 0 .935 1.352H49.97a1 1 0 0 0 0-2H36.123l-2.985-7.876 2.014-2.491 2.009 1.746a1.007 1.007 0 0 0 1.643-.594l1.322-8.118 6.785 2.312a7.549 7.549 0 0 1 4.682 4.504L55.555 58H53.97a1 1 0 0 0 0 2H57a1.007 1.007 0 0 0 .936-1.353zm-13.77-39.136h1.759a.906.906 0 0 1 .905.904v5.382a.906.906 0 0 1-.905.906h-1.759zm-24.334 7.192h-1.759a.906.906 0 0 1-.905-.906v-5.382a.906.906 0 0 1 .905-.904h1.76s.038 5.959 0 7.192zm12.146-15.6a10.16 10.16 0 0 1 9.15 6.288L38.85 18.43a4.677 4.677 0 0 1-4.986-.747 6.633 6.633 0 0 0-7.78-.736l-3.91 2.325c1.2-4.704 5.135-8.169 9.803-8.169zM21.832 23.168V21.8l5.273-3.133a4.632 4.632 0 0 1 5.433.51 6.72 6.72 0 0 0 7.15 1.07l2.098-.957a12.113 12.113 0 0 1 .38 2.98c-.464 14.245-18.826 15.065-20.334.9zM35.95 34.706v1.718l-3.968 5.464-4.153-5.473v-1.78a11.242 11.242 0 0 0 8.12.071zm-9.164 3.643 3.852 5.075-3.771 3.28-1.206-7.008zM8.444 58l3.96-10.516a7.551 7.551 0 0 1 4.681-4.505l6.724-2.245 1.387 8.06a1.007 1.007 0 0 0 1.641.585l2.01-1.746 2.013 2.491L27.875 58zm25.54 0h-3.97L32 52.763zm-1.985-9.65-1.642-2.03 1.642-1.428 1.642 1.427zm5.12-1.658-3.772-3.28 3.693-5.085 1.224 1.332z"
+                          fill="currentColor" opacity="1" data-original="currentColor"></path>
+                      </g>
+                    </svg></span>
+                  <h3 class="fs-5 mb-3">Surat Keterangan Manajemen Rekayasa Lalu Lintas (MRLL)</h3>
+                  <p class="mb-4">MRLL adalah dokumen yang memuat informasi dan rencana teknis rekayasa lalu lintas sebagai bagian dari pengelolaan dampak aktivitas tertentu terhadap arus lalu lintas. Dokumen ini biasanya dibutuhkan bagi perusahaan, instansi, atau perorangan yang melakukan kegiatan konstruksi, perbaikan jalan, atau aktivitas lain yang dapat memengaruhi lalu lintas. MRLL menjadi dasar dalam pelaksanaan rekayasa teknis seperti pengaturan jalur, pemasangan rambu, atau pengalihan arus lalu lintas.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="service-card p-4 rounded-4 h-100 d-flex flex-column justify-content-between gap-5">
+                <div><span class="icon mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                      x="0" y="0" viewbox="0 0 64 64" style="enable-background:new 0 0 512 512" xml:space="preserve">
+                      <g>
+                        <path
+                          d="m57.936 58.647-4.47-11.871a9.542 9.542 0 0 0-5.914-5.693l-7.659-2.609-1.944-2.116v-2.62a13.043 13.043 0 0 0 4.739-5.175 14.256 14.256 0 0 0 3.237.14 2.909 2.909 0 0 0 2.905-2.906v-5.382a2.895 2.895 0 0 0-1.495-2.523 13.84 13.84 0 0 0-2.807-7.777 1 1 0 0 0-1.597 1.205 11.879 11.879 0 0 1 2.386 6.19c-.012-.01-2.017.036-1.987-.023-4.064-11.113-18.668-11.126-22.702.024h-1.875c.73-9.938 13.556-14.987 21.539-8.81a1 1 0 0 0 1.196-1.605c-9.394-7.24-24.311-1.02-24.754 10.758a2.895 2.895 0 0 0-1.566 2.561v5.382a2.909 2.909 0 0 0 2.905 2.906c.4-.042 2.932.115 3.213-.122a12.843 12.843 0 0 0 4.542 5.038v2.757l-1.825 2.184-7.553 2.521a9.547 9.547 0 0 0-5.917 5.695l-4.47 11.871a1.008 1.008 0 0 0 .935 1.352H49.97a1 1 0 0 0 0-2H36.123l-2.985-7.876 2.014-2.491 2.009 1.746a1.007 1.007 0 0 0 1.643-.594l1.322-8.118 6.785 2.312a7.549 7.549 0 0 1 4.682 4.504L55.555 58H53.97a1 1 0 0 0 0 2H57a1.007 1.007 0 0 0 .936-1.353zm-13.77-39.136h1.759a.906.906 0 0 1 .905.904v5.382a.906.906 0 0 1-.905.906h-1.759zm-24.334 7.192h-1.759a.906.906 0 0 1-.905-.906v-5.382a.906.906 0 0 1 .905-.904h1.76s.038 5.959 0 7.192zm12.146-15.6a10.16 10.16 0 0 1 9.15 6.288L38.85 18.43a4.677 4.677 0 0 1-4.986-.747 6.633 6.633 0 0 0-7.78-.736l-3.91 2.325c1.2-4.704 5.135-8.169 9.803-8.169zM21.832 23.168V21.8l5.273-3.133a4.632 4.632 0 0 1 5.433.51 6.72 6.72 0 0 0 7.15 1.07l2.098-.957a12.113 12.113 0 0 1 .38 2.98c-.464 14.245-18.826 15.065-20.334.9zM35.95 34.706v1.718l-3.968 5.464-4.153-5.473v-1.78a11.242 11.242 0 0 0 8.12.071zm-9.164 3.643 3.852 5.075-3.771 3.28-1.206-7.008zM8.444 58l3.96-10.516a7.551 7.551 0 0 1 4.681-4.505l6.724-2.245 1.387 8.06a1.007 1.007 0 0 0 1.641.585l2.01-1.746 2.013 2.491L27.875 58zm25.54 0h-3.97L32 52.763zm-1.985-9.65-1.642-2.03 1.642-1.428 1.642 1.427zm5.12-1.658-3.772-3.28 3.693-5.085 1.224 1.332z"
+                          fill="currentColor" opacity="1" data-original="currentColor"></path>
+                      </g>
+                    </svg></span>
+                  <h3 class="fs-5 mb-3">Rekomendasi Analisis Dampak Lalu Lintas (ANDALALIN)</h3>
+                  <p class="mb-4">Rekomendasi ANDALALIN merupakan dokumen penting yang dibutuhkan sebelum mendirikan atau mengembangkan suatu bangunan yang berpotensi menimbulkan gangguan lalu lintas. Analisis ini bertujuan untuk mengevaluasi dampak dari suatu kegiatan atau pembangunan terhadap kondisi lalu lintas di sekitarnya, serta memberikan rekomendasi teknis penanganannya. Dokumen ini biasanya menjadi syarat dalam pengajuan izin pembangunan, terutama di kawasan padat atau strategis.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Services-->
+
+      <!-- ======= Cara Upload =======-->
+      <section class="section caraupload__v1" id="cara-upload">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-md-6 text-center mx-auto"><span class="subtitle text-uppercase mb-3" data-aos="fade-up"
+                data-aos-delay="0">Tata Cara Unggah Berkas</span>
+              <h2 data-aos="fade-up" data-aos-delay="100">Unggah Berkas</h2>
+              <p data-aos="fade-up" data-aos-delay="200">Untuk mengikuti proses pendaftaran, silakan ikuti
+                langkah-langkah berikut ini agar berkas Anda dapat terunggah dengan benar dan sesuai ketentuan</p>
+            </div>
+          </div>
+          <div class="row g-md-5">
+            <div class="col-md-6 col-lg-3">
+              <div class="step-card text-center h-100 d-flex flex-column justify-content-start position-relative"
+                data-aos="fade-up" data-aos-delay="0">
+                <div data-aos="fade-right" data-aos-delay="500"><img class="arch-line" src="assets/images/arch-line.svg"
+                    alt="image placeholder"></div><span
+                  class="step-number rounded-circle text-center fw-bold mb-5 mx-auto">1</span>
+                <div>
+                  <h3 class="fs-5 mb-4">Buka Website Resmi</h3>
+                  <p>Akses laman resmi kami melalui browser Anda, misalnya Google Chrome atau Safari, dengan mengetikkan
+                    alamat website.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="600">
+              <div class="step-card text-center h-100 d-flex flex-column justify-content-start position-relative">
+                <div data-aos="fade-right" data-aos-delay="1100"><img class="arch-line"
+                    src="assets/images/arch-line-reverse.svg" alt="image placeholder"></div><span
+                  class="step-number rounded-circle text-center fw-bold mb-5 mx-auto">2</span>
+                <h3 class="fs-5 mb-4">Klik Menu "Daftar"</h3>
+                <p>Setelah berhasil login, arahkan ke menu utama dan pilih Daftar. Anda akan diarahkan ke halaman
+                  pendaftaran.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="1200">
+              <div
+                class="step-card reverse text-center h-100 d-flex flex-column justify-content-start position-relative">
+                <div data-aos="fade-right" data-aos-delay="1700"><img class="arch-line"
+                    src="assets/images/arch-line.svg" alt="image placeholder"></div><span
+                  class="step-number rounded-circle text-center fw-bold mb-5 mx-auto">3</span>
+                <h3 class="fs-5 mb-4">Login ke Akun Anda</h3>
+                <p>Setelah klik Menu Pendaftaran, anda akan diarahkan untuk Login. Saat Login, anda harus mengisi email
+                  untuk keperluan pendaftaran sewaktu-waktu.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="1800">
+              <div class="step-card last text-center h-100 d-flex flex-column justify-content-start position-relative">
+                <span class="step-number rounded-circle text-center fw-bold mb-5 mx-auto">4</span>
+                <div>
+                  <h3 class="fs-5 mb-4">Isi Formulir</h3>
+                  <p>Lengkapi semua kolom formulir yang tersedia, Unggah dokumen yang diminta. Pastikan data yang disi
+                    benar dan sesuai.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Cara Upload-->
+
+      <!-- ======= peraturan =======-->
+      <section class="section peraturan__v2" id="peraturan">
+          <div class="container">
+            <div class="row mb-5">
+              <div class="col-md-6 col-lg-7 mx-auto text-center"><span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0">Peraturan</span>
+                <h2 class="h2 fw-bold mb-3" data-aos="fade-up" data-aos-delay="0">Peraturan</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Dibawah ini merupakan daftar Peraturan terkait Analisa Dampak Lalu Lintas (Andalalin) :</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <table class="table table-hover table-striped text-center"> 
+                  <thead>
+                    <tr>
+                      <th>No.</th>
+                      <th style="text-align: left;">Nama Peraturan</th>
+                      <th>Tahun</th>
+                      <th>Download</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1</td>
+                      <td style="text-align: left;">PM 17 : Penyelenggaraan Analisis Dampak Lalu Lintas</td>
+                      <td>2021</td>
+                      <td>
+                        <a href="assets/sk/sk1.pdf">
+                          <span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/cloud-arrow-down.svg" alt="Download" style="width: 30px;"></span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>2</td>
+                      <td style="text-align: left;">Undang-Undang 22 tentang Lalu Lintas dan Angkutan Jalan</td>
+                      <td>2009</td>
+                      <td>
+                        <a href="assets/sk/sk2.pdf">
+                          <span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/cloud-arrow-down.svg" alt="Download" style="width: 30px;"></span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>3</td>
+                      <td style="text-align: left;">Peraturan Walikota (Perwali) Kota Tangerang Selatan Nomor 58 tentang Pembatasan Operasional Mobil Barang</td>
+                      <td>2019</td>
+                      <td>
+                        <a href="assets/sk/sk3.pdf">
+                          <span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/cloud-arrow-down.svg" alt="Download" style="width: 30px;"></span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>4</td>
+                      <td style="text-align: left;">Peraturan Walikota (Perwali) Kota Tangerang Selatan Nomor 23 tentang Perencanaan, Pembangunan Serta Penyerahan Prasarana, Sarana, Dan Utilitas Umum Perumahan Skala Kecil Mandiri</td>
+                      <td>2022</td>
+                      <td>
+                        <a href="assets/sk/sk4.pdf">
+                          <span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/cloud-arrow-down.svg" alt="Download" style="width: 30px;"></span>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>5</td>
+                      <td style="text-align: left;"> SK Jalan Kota Tangerang Selatan</td>
+                      <td>2018</td>
+                      <td>
+                        <a href="assets/sk/sk5.pdf">
+                          <span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0"><img src="assets/images/cloud-arrow-down.svg" alt="Download" style="width: 30px;"></span>
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              
+            </div>
+          </div>
+      </section>
+      <!-- End peraturan-->
+
+      <!-- ======= Persyaratan =======-->
+      <section class="section persyaratan__v2" id="persyaratan">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-md-5 mx-auto text-center"><span class="subtitle text-uppercase mb-3" data-aos="fade-up"
+                data-aos-delay="0">Persyaratan</span>
+              <h2 class="mb-3" data-aos="fade-up" data-aos-delay="100">Daftar Persyaratan</h2>
+              <p data-aos="fade-up" data-aos-delay="200">Untuk mendukung proses administrasi dan kelancaran pengajuan dokumen terkait lalu lintas, berikut ini adalah daftar persyaratan yang perlu disiapkan oleh pemohon.</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="p-5 rounded-4 price-table popular h-100">
+                <div class="row">
+                  <div class="col-md-12 persyaratan-kontak">
+                    <h4 class="text-uppercase fw-bold mb-3 text-center" style="font-size: 20px;">List Persyaratan
+                      Rekomendasi Analisis Dampak Lalu Lintas (Andalalin).</h4>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                      <li class="d-flex gap-2 align-items-start mb-0 mt-5">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>1. Surat Permohonan Andalalin</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>2. KTP dan NPWP Pemohon</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>3. Keterangan Rencana Kota (KRK)</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>4. Bukti Kepemilikan Lahan (Sertifikat Tanah)</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>5. Site Plan</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>6. Surat Pernyataan dari RT/RW setempat</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>7. Surat Pernyataan Rincian Penggunaan Lahan</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>8. Dokumen Andalalin</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>9. Sertifikat Kompetensi Penyusun Andalalin</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="p-5 rounded-4 price-table popular h-100">
+                <div class="row">
+                  <div class="col-md-12 persyaratan-kontak">
+                    <h4 class="text-uppercase fw-bold mb-3 text-center" style="font-size: 20px;">List Persyaratan Surat
+                      KeteranganManajemen Rekayasa Lalu Lintas (MRLl).</h4>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                      <li class="d-flex gap-2 align-items-start mb-0 mt-5">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>1. Surat Permohonan</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>2. Data Perusahaan</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>3. Fotocopy Akte Perusahaan</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>4. Fotocopy KTP dan NPWP Pemohon</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>5. Fotocopy Site Plan/Rencana Tapak/IPR</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>6. Fotocopy Kepemilikan Tanah</span>
+                      </li>
+                      <li class="d-flex gap-2 align-items-start mb-0">
+                        <span class="icon rounded-circle position-relative mt-1"><i class="bi bi-check"></i></span>
+                        <span>7. Fotocopy Keterangan Rencana Kota (KRK)</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End persyaratan-->
+
+      <!-- ======= Kontak =======-->
+      <section class="section kontak__v2" id="kontak">
+        <div class="container">
+          <div class="row mb-5">
+            <div class="col-md-6 col-lg-7 mx-auto text-center"><span class="subtitle text-uppercase mb-3"
+                data-aos="fade-up" data-aos-delay="0">Kontak</span>
+              <h2 class="h2 fw-bold mb-3" data-aos="fade-up" data-aos-delay="0">Hubungi Kami</h2>
+              <p data-aos="fade-up" data-aos-delay="100">Jangan ragu untuk menghubungi kami melalui kontak resmi yang tersedia. Kami berkomitmen untuk memberikan pelayanan terbaik demi kelancaran proses Anda.</p>
+            </div>
+          </div>
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-6">
+              <div class="d-lg-flex p-5 rounded-4 content" data-aos="fade-in" data-aos-delay="0">
+                <div class="row">
+                  <div class="col-lg-12">
+                    <div class="h-100 flex-column justify-content-between d-flex">
+                      <div>
+                        <h2 class="mb-4">Informasi Kontak</h2>
+                        <div class="d-flex flex-column">
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="100">
+                            <div class="icon text-center mb-4"><i class="bi bi-geo-alt"></i></div><span> <span
+                                class="d-block">Alamat</span>
+                              <address class="fw-bold">Kawasan Perkantoran  Lengkong Wetan<br> Jl.Promoter No.3, Kel. Lengkong Wetan <br> Kec. Serpong Kota Tangerang Selatan</address>
+                            </span>
+                          </div>
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="200">
+                            <div class="icon text-center mb-4"><i class="bi bi-telephone"></i></div><span> <span
+                                class="d-block">Telepon</span><strong>(021)-7565366/67</strong></span>
+                          </div>
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="300">
+                            <div class="icon text-center mb-4"><i class="bi bi-telephone-plus"></i></div><span> <span
+                                class="d-block">FAX</span><strong>7565368</strong></span>
+                          </div>
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="400">
+                            <div class="icon text-center mb-4"><i class="bi bi-send"></i></div><span> <span
+                                class="d-block">Email</span><strong>dishub@tangerangselatankota.go.id<br>mlalulintas2@gmail.com</strong> (Bidang Lalu Lintas)</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="d-lg-flex p-5 rounded-4 content" data-aos="fade-in" data-aos-delay="0">
+                <div class="row">
+                  <div class="col-lg-12">
+                    <div class="h-100 flex-column justify-content-between d-flex">
+                      <div>
+                        <h2>Jam Operasional</h2>
+                        <div class="d-flex flex-column">
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="0">
+                            <div class="icon text-center"><i class="bi bi-clock-fill"></i></div><span class="m-3"><strong>07.00 – 16.00 WIB</strong></span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mt-3">
+                        <h2 class="mt-3">Sosial Media</h2>
+                        <div class="d-flex flex-column">
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="0">
+                            <div class="icon text-center mb-4"><i class="bi bi-instagram"></i></div><span> <span
+                                class="d-block">Instagram</span><strong>@dishub_tangsel</strong></span>
+                          </div>
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="100">
+                            <div class="icon text-center mb-4"><i class="bi bi-facebook"></i></div><span> <span
+                                class="d-block">Facebook</span><strong>Dishub Tangsel</strong></span>
+                          </div>
+                          <div class="d-flex align-items-start gap-3" data-aos="fade-up" data-aos-delay="200">
+                            <div class="icon text-center mb-4"><i class="bi bi-youtube"></i></div><span> <span
+                                class="d-block">You Tube</span>
+                              <strong>Dishub Tangsel</strong></span>
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End kontak-->
+
+      <!-- ======= Stats =======-->
+      <section class="stats__v3 section">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="d-flex flex-wrap content rounded-4" data-aos="fade-up" data-aos-delay="0">
+                <div class="rounded-borders">
+                  <div class="rounded-border-1"></div>
+                  <div class="rounded-border-2"></div>
+                  <div class="rounded-border-3"></div>
+                </div>
+                <div class="col-12 mb-4 mb-md-0 text-center" data-aos="fade-up" data-aos-delay="100">
+                  <div class="stat-item">
+                    <h3 class="fs-1 fw-bold">Daftar Sekarang</h3>
+                    <p class="mb-0">Ajukan Dokumen Anda dan Mulai Proses Pengajuan Andalalin / MRLL Secara Online</p>
+                    <div class="col-md-6 col-lg-7 mx-auto text-center">
+                      <a href="http://l.ead.me/bgBDQT" target="_blank">
+                        <span class="subtitle text-uppercase mb-3" data-aos="fade-up" data-aos-delay="0">Daftar</span>
+                      </a>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+      </section>
+      <!-- End Stats-->
+
+      <!-- ======= Footer =======-->
+      <footer class="footer pt-5 pb-5">
+        <div class="container">
+          <div class="row justify-content-between mb-5 g-xl-5">
+            <div class="col-md-4 mb-5 mb-lg-0">
+              <div class="d-flex align-items-center mb-2">
+                <img src="assets/images/dishub.png" alt="Logo" style="width: 40px; height: auto;">
+                <div class="ms-3">
+                  <div class="fw-bold" style="line-height: 1;">SIANSELMA</div>
+                  <span style="font-size: 0.85rem;">Dinas Perhubungan Kota Tangerang Selatan</span>
+                </div>
+              </div>
+              <p class="mb-4">Terwujudnya Tangsel Unggul, Menuju Kota Lestari, Saling Terkoneksi, Efektif dan Efisien.</p>
+            </div>
+            <div class="col-md-7">
+              <div class="row g-2">
+                <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                  <h3 class="mb-3">Link Terkait</h3>
+                  <ul class="list-unstyled">
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#tentang-kami">Tentang Kami</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#cara-upload">Tata Cara Unggah</a></li>
+                    <li><a href="#peraturan">Peraturan</a></li>
+                    <li><a href="#persyaratan">Persyaratan</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                  <h3 class="mb-3">Akun</h3>
+                  <ul class="list-unstyled">
+                    <li><a href="page-signup.html">Login</a></li>
+                    <li><a href="http://l.ead.me/bgBDQT" target="_blank">Daftar</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 quick-peraturan">
+                  <h3 class="mb-3">Kontak</h3>
+                  <p class="d-flex mb-3">
+                    <i class="bi bi-geo-alt-fill me-3"></i>
+                    <span>Kawasan Perkantoran Lengkong Wetan Jl.Promoter No.3 Kel. Lengkong Wetan Kec. Serpong Kota Tangerang Selatan</span>
+                  </p>
+                  <a class="d-flex mb-3" href="mailto:dishub@tangerangselatankota.go.id">
+                    <i class="bi bi-envelope-fill me-3"></i>
+                    <span>dishub@tangerangselatankota.go.id</span>
+                  </a>
+                  <a class="d-flex mb-3" href="tel://0227565366/67">
+                    <i class="bi bi-telephone-fill me-3"></i>
+                    <span>(021)-7565366/67</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row credits pt-3">
+            <div class="col-xl-8 text-center text-xl-start mb-3 mb-xl-0">
+              &copy;
+              <script>document.write(new Date().getFullYear());</script> SIANSELMA.
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- End Footer-->
+    </main>
+  </div>
+
+  <!-- ======= Back to Top =======-->
+  <button id="back-to-top"><i class="bi bi-arrow-up-short"></i></button>
+  <!-- End Back to top-->
+
+  <!-- ======= Javascripts =======-->
+  <script src="assets/vendors/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendors/gsap/gsap.min.js"></script>
+  <script src="assets/vendors/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendors/isotope/isotope.pkgd.min.js"></script>
+  <script src="assets/vendors/glightbox/glightbox.min.js"></script>
+  <script src="assets/vendors/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendors/aos/aos.js"></script>
+  <script src="assets/js/custom.js"></script>
+  <!-- End JavaScripts-->
+</body>
+
+</html>
